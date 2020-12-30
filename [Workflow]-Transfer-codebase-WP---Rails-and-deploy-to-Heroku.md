@@ -11,8 +11,10 @@
 
 ### 2. Upload all assets to S3
 #### 2.1. Create new S3 bucket
-#### 2.2. Upload folder wp-includes & wp-content
-#### 2.3. Create CloudFront for enabling CDN and connect it to newly created bucket
+#### 2.2. Allow CORS
+#### 2.3. Upload folder wp-includes & wp-content 
+          
+#### 2.4. Create CloudFront for enabling CDN and connect it to newly created bucket
 
 
 
