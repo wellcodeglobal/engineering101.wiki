@@ -25,7 +25,7 @@
 
 
 ### 5. Move code in index.html from wp to new rails project
-> app/view/home/index.html.slim
+> app/view/home/index.html.erb
 
 ### 6. Add config to allow the page can be accessible through rails
 #### 6.1. Create new routes
