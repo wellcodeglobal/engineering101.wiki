@@ -1,5 +1,3 @@
-Resources: https://www.wpbeginner.com/wp-tutorials/how-to-move-wordpress-from-local-server-to-live-site/
-
 ### 1. Change IP and Domain name in virtual host of lsws
 _*Try searching where to change the config using this_
 ```
@@ -22,6 +20,7 @@ certbot certonly
 ```
 
 ### 4. Change url data in the database
+Resources: https://www.wpbeginner.com/wp-tutorials/how-to-move-wordpress-from-local-server-to-live-site/
 _*Look for the password and user using this command:_
 ```
 ag DB_PASS /var/www/
