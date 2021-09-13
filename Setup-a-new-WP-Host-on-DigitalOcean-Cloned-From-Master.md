@@ -27,3 +27,11 @@ ag DB_PASS /var/www/
 ag DB_USER /var/www/
 ```
 Prereq. must installed silver-searcher
+
+### 5. Edit wp-config.php 
+Add these line on top of file after WP_CACHE in /var/www/html/
+```
+define('WP_SITEURL','https://' . $_SERVER['HTTP_HOST'] . '/');
+define('WP_HOME','https://' . $_SERVER['HTTP_HOST'] . '/');
+
+```
